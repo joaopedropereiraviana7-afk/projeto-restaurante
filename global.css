@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+
+:root{
+    --color-wine900: #4e051a;
+    --color-wine700: #6b1d2f;
+    --color-olive600: #42522b;
+    --color-olive200: #dceac0;
+    --color-brown900: #352300;
+    --color-gold: #e5b85c;
+
+    --color-cream100: #fcf9f3;
+    --color-cream200: #f4f1ea;
+    --color-cream300: #e6e2d8;
+
+    --color-white: #ffffff;
+    --color-gray: #594a4c;
+    --color-dark: #1c1c18;
+
+    --font-title: "EB Garamond", serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--color-cream100);
+    color: var(--color-dark);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+    transition: 0.2s;
+}
+
+ul{
+    list-style: none;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+h1, h2, h3{
+    font-family: var(--font-title);
+    color: var(--color-wine900);
+    font-weight: 600;
+}
+
+.eyebrow{
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--color-gray);
+    margin-bottom: 6px;
+}
+
+
+.btnPrimary, .btnSecondary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btnPrimary{
+    background-color: var(--color-wine900);
+    color: var(--color-white);
+}
+
+.btnPrimary:hover{
+    background-color: var(--color-wine700);
+}
+
+.btnSecondary{
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    border: 1px solid var(--color-cream300);
+}
+
+.btnSecondary:hover{
+    background-color: var(--color-cream200);
+}
